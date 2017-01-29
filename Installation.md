@@ -29,6 +29,8 @@ After saving the file with above contents, you can try accessing it via a **web-
 php -S localhost:8080 index.php
 ```
 
+Now try visiting [http://localhost:8080](http://localhost:8080) in your browser, you should see text ```Hello world!```.
+
 **Note:** For [Apache](https://httpd.apache.org/) users ([XAMPP](https://www.apachefriends.org/index.html), [WAMP](https://bitnami.com/stack/wamp) or [MAMP](https://bitnami.com/stack/mamp)), they can create **.htaccess** in their project directory with following contents to enable **rewrites**:
 
 ```apache
